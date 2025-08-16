@@ -1,0 +1,147 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+   }
+
+.navbar {
+    background-color: white;
+    height: 80px;
+}
+
+/* Remove border and set font size for the navbar toggler */
+.navbar-toggler {
+    border: none !important; /* Override any borders */
+    font-size: 1.25rem !important; /* Set font size */
+}
+
+/* Remove focus styles from navbar toggler and close button */
+.navbar-toggler:focus, .btn-close:focus {
+    box-shadow: none !important; /* Remove box shadow on focus */
+    outline: none !important; /* Remove outline on focus */
+}
+
+
+.nav-link {
+    color: #666777;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #000;
+}
+
+/* Style for the underline effect on hover and active states */
+.underline::before {
+    content: ""; /* Create an empty content block for the underline effect */
+    position: absolute; /* Position it absolutely relative to its parent */
+    bottom: 0; /* Align it to the bottom of the parent */
+    left: 50%; /* Center it horizontally */
+    transform: translateX(-50%); /* Center it accurately */
+    width: 0; /* Start with zero width */
+    height: 2px; /* Set the height of the underline */
+    background-color: red; /* Set the color of the underline */
+    visibility: hidden; /* Hide the underline initially */
+    transition: 0.3s ease-in-out; /* Smooth transition for width and visibility */
+}
+
+/* Show the underline on hover and when the nav-link is active */
+.underline:hover::before,
+.underline.nav-link.active::before {
+    width: 100%; /* Expand the width to full */
+    visibility: visible; /* Make the underline visible */
+}
+
+/* Ensure .underline class has a relative position for absolute positioning of ::before */
+.nav-link.underline {
+    position: relative;
+}
+
+/* Style for countdown elements */
+.countdown {
+    background-color: red; /* Set background color */
+    color: white; /* Set text color */
+    padding-top: 20px; /* Add padding to the top */
+}
+
+.text-center p.h1 {
+    font-size: 4rem; /* Larger font size for h1 */
+}
+
+.time {
+    margin: 0; /* Remove margins for better control */
+}
+.time p {
+    margin: 0; /* Remove margin for paragraphs */
+}
+.time p.h2 {
+    margin-bottom: 0.2rem; /* Reduce spacing below the h2 */
+    font-size: 3rem; /* Font size for h2 */
+}
+.time p.h6 {
+    margin-top: 0.2rem; /* Reduce spacing above the h6 */
+    font-size: 1.7rem; /* Font size for h6 */
+}
+/* Responsive adjustments */
+@media (max-width: 992px) { /* Tablets and small desktops */
+    .countdown {
+        padding: 15px; /* Less padding on medium screens */
+    }
+    .text-center p.h1 {
+        font-size: 2.5rem; /* Smaller font size for h1 */
+    }
+    .time p.h2 {
+        font-size: 1.75rem; /* Smaller font size for h2 */
+    }
+    .time p.h6 {
+        font-size: 0.875rem; /* Smaller font size for h6 */
+    }
+}
+@media (max-width: 768px) { /* Tablets and large mobile devices */
+    .countdown {
+        padding: 10px; /* Less padding on small screens */
+    }
+    .text-center p.h1 {
+        font-size: 2rem; /* Smaller font size for h1 */
+    }
+    .time p.h2 {
+        font-size: 1.5rem; /* Smaller font size for h2 */
+    }
+    .time p.h6 {
+        font-size: 0.75rem; /* Smaller font size for h6 */
+    }
+}
+@media (max-width: 576px) { /* Mobile devices */
+    .countdown {
+        padding: 5px; /* Minimal padding on mobile screens */
+    }
+    .text-center p.h1 {
+        font-size: 1.5rem; /* Even smaller font size for h1 */
+    }
+    .time p.h2 {
+        font-size: 1.25rem; /* Smaller font size for h2 */
+    }
+    .time p.h6 {
+        font-size: 0.625rem; /* Smaller font size for h6 */
+    }
+} 
+
+/* Ensure that invalid feedback is always visible */
+.invalid-feedback {
+    display: block;
+}
+
+/* Display form-check elements inline with a margin to the right */
+.form-check-inline {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+
+.btn.btn-outline-light.btn-text-opacity {
+    color: rgba(255, 255, 255, 0.5) !important; /* Ensure higher specificity */
+}
+
+.btn.btn-outline-light.btn-text-opacity:hover {
+    color: rgba(255, 255, 255, 1) !important; /* Fully opaque on hover */
+}

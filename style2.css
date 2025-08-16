@@ -1,0 +1,135 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+   }
+
+.navbar {
+    background-color: white;
+    height: 80px;
+}
+
+.navbar-toggler {
+    border: none !important;
+    font-size: 1.25rem !important;
+}
+
+.navbar-toggler:focus, .btn-close:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.nav-link {
+    color: #666777;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #000;
+}
+
+.underline::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background-color: red;
+    visibility: hidden;
+    transition: 0.3s ease-in-out;
+}
+
+.underline:hover::before,
+.underline.nav-link.active::before {
+    width: 100%;
+    visibility: visible;
+}
+
+.nav-link.underline {
+    position: relative;
+}
+
+.custom-bg {
+    background-color: red; /* Background color */
+    color: white; /* Text color */
+}
+
+/* Optional: Adjust margins for better centering */
+h1 {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Initial state for h1 element */
+.animate-in {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Final state when h1 element is visible */
+.animate-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Optional: Responsive padding and margins */
+@media (max-width: 768px) {
+    .animate-in {
+        padding: 15px; /* Adjust padding for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .animate-in {
+        padding: 10px; /* Further adjusted padding for very small screens */
+    }
+}
+
+.gradient-background {
+    height: 200px; /* Adjust the height as needed */
+    background: linear-gradient(to bottom, red, white);
+    margin: 0; /* Remove top margin */
+    border: none; /* Remove border */
+    margin-bottom: 80px; /* Adjust the bottom margin as needed */
+}
+
+.card {
+    margin-bottom: 20px; /* Space between cards */
+}
+.achievement-cards {
+    margin-top: 20px;
+}
+.achievement-cards h2 {
+    margin-bottom: 20px;
+}
+
+.h1 {
+    text-align: center;
+    margin-top: 20px;
+    display: inline-block;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.h1::after {
+    content: '';
+    display: block;
+    width: 100%; /* Make the line as long as the text */
+    height: 3px; /* Adjust height as needed */
+    background-color: red;
+    margin-top: 10px; /* Adjust space between text and underline as needed */
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}

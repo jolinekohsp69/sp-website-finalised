@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FUTURE</title>
+  <!--Custom Css-->
+  <link href="style2.css" rel="stylesheet">
+  <!--Boostrap Css-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+
+  <!--Navigation Bar-->
+  <nav class="navbar navbar-expand-lg fixed-top" id="navbarID"> 
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <img src="sp-70-logo.png" alt="sp70" height="60" width="300" class="img-fluid">
+        <!--image attribution: https://www.sp.edu.sg/sp70#stories image credit: Singapore Polytechnic-->
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!--SideBar Part-->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbar">
+        <div class="offcanvas-header">
+          <img src="../images/sp_informal_logo_300.png" alt="sp70" height="30" width="150" class="img-fluid">
+          <!--image attribution: https://mysas2.sp.edu.sg/psp/csprdstu/?cmd=login&languageCd=ENG&gad_source=1&gclid=Cj0KCQjwzby1BhCQARIsAJ_0t5Oh6UiT1xXjbsCfrEXdG3ljExyvTEtcAv8tfUm1Phx2IYrtnCCTvhUaAvNpEALw_wcB image credit: Singapore Polytechnic-->
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 active fw-bold position-relative underline" aria-current="page"
+                 href="index.html">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 fw-bold position-relative underline"  href="index_2.html">ACHIEVEMENTS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 fw-bold position-relative underline"  href="index_3.html">WISHES</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="d-flex justify-content-center align-items-center vh-100 text-center custom-bg">
+    <div>
+        <h1 class="hero-heading mb-0 animate-in fs-1 fs-md-2 fs-sm-3">Singapore Polytechnic Achievements</h1>
+    </div>
+</section>
+
+<div class="gradient-background">
+  <!-- Content goes here -->
+</div>
+
+<header class="text-center fs-1">
+  <p class="h1">SP ACHIEVEMENTS</p>
+</header>
+
+<!-- Container for achievement cards -->
+<div class="container mt-4">
+  <div class="achievement-cards">
+      <div class="row">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+              <div class="card">
+                  <!-- Image for Card 1 with modal trigger -->
+                  <img src="eee_hackathon.jpg" width="302" height="335" class="card-img-top" alt="Card Image 1" data-bs-toggle="modal" data-bs-target="#modal1">
+                  <!-- image attribution: https://www.sp.edu.sg/engineering-cluster/eee/courses/full-time-diplomas/electrical-electronic-engineering/achievements/eee-team-1st-place-at-ntu-deep-learning-week-2024-hackathon image credit: Singapore Polytechnic-->
+                  <div class="card-body">
+                      <!-- Title and description for Card 1 -->
+                      <h5 class="card-title text-center">EEE team 1st Place at NTU Deep Learning Week 2024 Hackathon</h5>
+                      <br>
+                      <p class="card-text text-center">The EEE team, Kopi O Kosong, secured 1st Place and a $5,000 prize at the NTU Deep Learning Week 2024 Hackathon, held from March 4-8, 2024. Their winning project, “PitchMe,” is an innovative AI-driven platform designed to improve presentation skills by correcting posture, transcribing speech in real time, refining content with NLP, and assessing the presenter’s tone for emotional and persuasive effectiveness.</p>
+                  </div>
+              </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+              <div class="card">
+                  <!-- Image for Card 2 with modal trigger -->
+                  <img src="soc_hackathon.jpg" width="302" height="335" class="card-img-top" alt="Card Image 2" data-bs-toggle="modal" data-bs-target="#modal2">
+                  <!-- image attribution: https://www.sp.edu.sg/soc/news/soc/information-technology-students-won-the-first-place-in-giis-hackathon-x-2k24 image credit: Singapore Polytechnic-->
+                  <div class="card-body">
+                      <!-- Title and description for Card 2 -->
+                      <h5 class="card-title text-center">Information Technology students won the first place in GIIS Hackathon X 2K24</h5>
+                      <p class="card-text text-center">Nyan Lin Htun and Kaushik Manian from the Diploma in Information Technology, along with a student from the Diploma in Computer Engineering, won 1st place in the Senior Category at the Global Indian International School (GIIS) Hackathon X 2K24. Held on July 26-27, 2024, this 24-hour event saw over 250 students from secondary schools and polytechnics competing to foster innovation and problem-solving skills.</p>
+                  </div>
+              </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-md-6 col-12 col-lg-4">
+              <div class="card">
+                  <!-- Image for Card 3 with modal trigger -->
+                  <img src="artificial-intelligence-innovation-challenge.jpg" width="302" height="335" class="card-img-top" alt="Card Image 3" data-bs-toggle="modal" data-bs-target="#modal3">
+                <!-- image attribution: https://www.sp.edu.sg/engineering-cluster/eee/courses/full-time-diplomas/electrical-electronic-engineering/achievements/eee-team-awarded-1st-runner-up-at-high-performance-computing-(hpc)-artificial-intelligence-innovation-challenge image credit: Singapore Polytechnic-->
+                  <div class="card-body">
+                      <!-- Title and description for Card 3 -->
+                      <h5 class="card-title text-center">EEE team awarded 1st Runner-Up at High Performance Computing (HPC) Artificial Intelligence Innovation Challenge</h5>
+                      <p class="card-text text-center">The EEE team, ByteHealers, secured 1st Runner-Up at the High Performance Computing AI Innovation Challenge (Nov 2023 - Jul 2024). Their "PressureGuard" bio-wearable ring, developed with guidance from Wang Wei, uses PPG signals and machine learning for continuous blood pressure monitoring and real-time tracking via a mobile app.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+<!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+          <!-- Image for Modal 1 -->
+          <img src="eee_hackathon.jpg" class="img-fluid" alt="Card Image 1">
+           <!-- image attribution: https://www.sp.edu.sg/engineering-cluster/eee/courses/full-time-diplomas/electrical-electronic-engineering/achievements/eee-team-1st-place-at-ntu-deep-learning-week-2024-hackathon image credit: Singapore Polytechnic-->
+      </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+          <!-- Image for Modal 2 -->
+          <img src="soc_hackathon.jpg" class="img-fluid" alt="Card Image 2">
+           <!-- image attribution: https://www.sp.edu.sg/soc/news/soc/information-technology-students-won-the-first-place-in-giis-hackathon-x-2k24 image credit: Singapore Polytechnic-->
+      </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+          <!-- Image for Modal 3 -->
+          <img src="artificial-intelligence-innovation-challenge.jpg" class="img-fluid" alt="Card Image 3">
+          <!-- image attribution: https://www.sp.edu.sg/engineering-cluster/eee/courses/full-time-diplomas/electrical-electronic-engineering/achievements/eee-team-awarded-1st-runner-up-at-high-performance-computing-(hpc)-artificial-intelligence-innovation-challenge image credit: Singapore Polytechnic-->
+      </div>
+  </div>
+</div>
+
+<footer class="py-5 mt-5 bg-dark">
+  <div class="container text-center">
+    <p class="display-5 mb-3 text-white-50">Singapore Polytechnic</p>
+    <div class="mb-3 d-flex justify-content-center">
+      <a href="https://www.facebook.com/singaporepolytechnic/" class="text-white-50 mx-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://x.com/i/flow/login?redirect_after_login=%2Fsingaporepoly" class="text-white-50 mx-3"><i class="bi bi-twitter"></i></a>
+      <a href="https://www.instagram.com/singaporepoly/?hl=en" class="text-white-50 mx-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://sg.linkedin.com/school/singapore-polytechnic/" class="text-white-50 mx-3"><i class="bi bi-linkedin"></i></a>
+    </div>
+    <small class="text-white-50 d-block mb-3">&copy;Copyright by Joline Koh. All rights reserved.</small>
+    <button onclick="scrollToTop()" class="btn btn-white-50 mt-3" style="color: rgba(255, 255, 255, 0.5);">Back To The Top</button>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="index_2.js"></script>
+
+</body>
+</html>

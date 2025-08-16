@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Custom Css-->
+    <link href="style3.css" rel="stylesheet">
+     <!--Boostrap Css-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+     <title>WISHES</title>
+</head>
+<body>
+
+    
+  <!--Navigation Bar-->
+  <nav class="navbar navbar-expand-lg fixed-top" id="navbarID"> 
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <img src="sp-70-logo.png" alt="sp70" height="60" width="300" class="img-fluid">
+        <!--image attribution: https://www.sp.edu.sg/sp70#stories image credit: Singapore Polytechnic-->
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!--SideBar Part-->
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbar">
+        <div class="offcanvas-header">
+          <img src="sp_informal_logo_300.png" alt="sp70" height="30" width="150" class="img-fluid">
+          <!--image attribution: https://mysas2.sp.edu.sg/psp/csprdstu/?cmd=login&languageCd=ENG&gad_source=1&gclid=Cj0KCQjwzby1BhCQARIsAJ_0t5Oh6UiT1xXjbsCfrEXdG3ljExyvTEtcAv8tfUm1Phx2IYrtnCCTvhUaAvNpEALw_wcB image credit: Singapore Polytechnic-->
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 active fw-bold position-relative underline" aria-current="page"
+                href="index.html">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 fw-bold position-relative underline" href="index_2.html">ACHIEVEMENTS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-3 fw-bold position-relative underline" href="index_3.html">WISHES</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+           <div class="countdown my-5 mt-5">
+            <div class="text-center my-4 mx-4">
+                <p class="h1">SP 70 Countdown</p>
+            </div>
+            <div class="container d-flex justify-content-center align-items-center">
+                <div id="countdown" class="values d-flex justify-content-center text-center">
+                    <div class="time mx-4 my-4">
+                        <p class="h2" id="Days">00</p>
+                        <p class="h6">Days</p>
+                    </div>
+                    <div class="time mx-4 my-4">
+                        <p class="h2" id="Hours">00</p>
+                        <p class="h6">Hours</p>
+                    </div>
+                    <div class="time mx-4 my-4">
+                        <p class="h2" id="Minutes">00</p>
+                        <p class="h6">Minutes</p>
+                    </div>
+                    <div class="time mx-4 my-4">
+                        <p class="h2" id="Seconds">00</p>
+                        <p class="h6">Seconds</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+       <div class="container">
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <h2 class="text-center mb-4">Your Wishes For SP Turning 70!</h2>
+                <form id="wishForm" class="row g-3 needs-validation" novalidate>
+                    
+                    <!-- Name and Email -->
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name:</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                            <div class="invalid-feedback">
+                                Name is required.
+                            </div>
+                        </div>
+    
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                            <div class="invalid-feedback">
+                                Please provide a valid email address.
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Relation and Gender -->
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="relation" class="form-label">Relation to SP:</label>
+                            <select class="form-select" id="relation" required>
+                                <option value="" disabled selected>Choose...</option>
+                                <option value="1">Student (PFP, Y1, Y2, Y3, Part-time diploma)</option>
+                                <option value="2">Alumni</option>
+                                <option value="3">Parent of Student</option>
+                                <option value="4">Lecturer</option>
+                                <option value="5">Other</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Please select your relation to SP.
+                            </div>
+                        </div>
+    
+                        <div class="mb-3">
+                            <label class="form-label">Gender:</label>
+                            <div class="d-flex">
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" id="Male" name="gender" value="1" class="form-check-input" required>
+                                    <label for="Male" class="form-check-label">Male</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" id="Female" name="gender" value="2" class="form-check-input" required>
+                                    <label for="Female" class="form-check-label">Female</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" id="Other" name="gender" value="3" class="form-check-input" required>
+                                    <label for="Other" class="form-check-label">Will ot disclose</label>
+                                </div>
+                            </div>
+                            <div class="invalid-feedback">
+                                Please select your gender.
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Experience and Wishes -->
+                    <div class="col-md-12">
+                        <div class="mb-3">
+                            <label for="experience" class="form-label">Share Your Fondest Memories From Singapore Polytechnic</label>                            </label>
+                            <textarea class="form-control" id="experience" placeholder="Write.." rows="4" required></textarea>
+                            <div class="invalid-feedback">
+                                Memories field is required.
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="col-md-12">
+                        <div class="mb-3">
+                            <label for="wishes" class="form-label">Wishes For Singapore Polytechnic:</label>
+                            <textarea class="form-control" id="wishes" placeholder="Write.." rows="4" required></textarea>
+                            <div class="invalid-feedback">
+                                Wishes field is required.
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="col-md-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="tnc" required>
+                            <label class="form-check-label" for="tnc">
+                                I agree to share my particulars from above.
+                            </label>
+                            <div class="invalid-feedback">
+                                You must agree to share your particulars.
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="col-md-12">
+                      <button class="btn btn-primary" type="submit">Submit</button>
+                      <button class="btn btn-secondary ms-3" type="reset">Reset</button>
+                  </div>
+    
+                </form>
+            </div>
+        </div>
+    </div>
+
+   
+  <footer class="py-5 mt-5 bg-dark">
+    <div class="container text-center">
+      <p class="display-5 mb-3 text-white-50">Singapore Polytechnic</p>
+      <div class="mb-3 d-flex justify-content-center">
+        <a href="https://www.facebook.com/singaporepolytechnic/" class="text-white-50 mx-3"><i class="bi bi-facebook"></i></a>
+        <a href="https://x.com/i/flow/login?redirect_after_login=%2Fsingaporepoly" class="text-white-50 mx-3"><i class="bi bi-twitter"></i></a>
+        <a href="https://www.instagram.com/singaporepoly/?hl=en" class="text-white-50 mx-3"><i class="bi bi-instagram"></i></a>
+        <a href="https://sg.linkedin.com/school/singapore-polytechnic/" class="text-white-50 mx-3"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <small class="text-white-50 d-block mb-3">&copy;Copyright by Joline Koh. All rights reserved.</small>
+      <button onclick="scrollToTop()" class="btn btn-white-50 mt-3" style="color: rgba(255, 255, 255, 0.5);">Back To The Top</button>
+    </div>
+  </footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="index_3.js"></script>
+</body>
+</html>
+
